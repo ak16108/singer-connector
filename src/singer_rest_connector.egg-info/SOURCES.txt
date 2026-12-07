@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/singer_connector/__init__.py
+src/singer_connector/api.py
+src/singer_connector/client.py
+src/singer_connector/connector.py
+src/singer_rest_connector.egg-info/PKG-INFO
+src/singer_rest_connector.egg-info/SOURCES.txt
+src/singer_rest_connector.egg-info/dependency_links.txt
+src/singer_rest_connector.egg-info/requires.txt
+src/singer_rest_connector.egg-info/top_level.txt
+tests/test_baseline.py
