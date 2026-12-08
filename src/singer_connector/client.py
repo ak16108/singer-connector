@@ -1,14 +1,3 @@
-import time
-class APIClient:
-    def __init__(self,api,max_retries=3): self.api=api; self.max_retries=max_retries
-    def fetch_page(self,offset):
-        retries=0
-        while True:
-            r=self.api.get_page(offset)
-            if r.status_code==200: return r.json()
-            retries+=1
-            if retries>self.max_retries: raise RuntimeError(f"HTTP {r.status_code}")
-            time.sleep(0)
 import random,time
 RETRYABLE={429,500,502,503,504}
 class APIError(RuntimeError): pass
